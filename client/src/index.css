@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+    font-family: "Outfit", sans-serif;
+}
+
+/* Fix autofill background in Tailwind apps */
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #333A56 inset !important; /* match your input bg */
+  -webkit-text-fill-color: white !important;
+  caret-color: white;
+}
